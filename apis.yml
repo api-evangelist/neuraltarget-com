@@ -1,0 +1,29 @@
+aid: neuraltarget-com
+name: NeuralTarget Strategy Catalog API
+description: 'NeuralTarget Strategy Catalog API is a company surfaced via the API Evangelist harvest backlog
+  (source: new-submission) and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/neuraltarget-com/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-12'
+modified: '2026-12-12'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://neuraltarget.com
+- type: Documentation
+  url: https://neuraltarget.com/developers
+x-submission-notes: 'NeuralTarget is a subscription marketplace for pre-built, backtested automated trading
+  strategies covering MetaTrader 4, MetaTrader 5, TradingView (Pine Script), and FreqTrade.  This API
+  exposes: - GE'
+x-submission-probe: root 200, invented path 404, docs 200
